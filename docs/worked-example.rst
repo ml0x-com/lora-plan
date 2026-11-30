@@ -1,5 +1,5 @@
 Counting adapters and checking a memory budget
-=============================================
+==============================================
 
 This example uses 32 decoder layers, a hidden size of 4,096, an intermediate
 size of 14,336, 32 query heads and eight key/value heads. Those dimensions describe
